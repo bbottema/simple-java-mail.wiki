@@ -1,5 +1,3 @@
-## Concerning the log4j warning ##
-
 By default, you may get two warnings as follows:
 
 ```
@@ -7,7 +5,7 @@ log4j:WARN No appenders could be found for logger (org.codemonkey.vesijama.Maile
 log4j:WARN Please initialize the log4j system properly.
 ```
 
-This is because Simple Java Mail uses the log4j logging library which needs you to define how you want your logging.
+This is because **older** versions of Simple Java Mail use the log4j logging library which needs you to define how you want your logging.
 
 A quick solution if you're not interested in any of this, just copy paste the following snipper in your own application.
 
