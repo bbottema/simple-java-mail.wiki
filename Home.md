@@ -22,7 +22,11 @@ Simple Java Mail is now available in Maven Central:
 
 ### Latest Progress ###
 
-v2.2 (unreleased): [fluent interface](http://en.wikipedia.org/wiki/Builder_pattern) for building emails (see [manual](Manual) for an example), bugfixes
+v2.2 (unreleased): 
+
+  * [Fluent interface](http://en.wikipedia.org/wiki/Builder_pattern) for building emails (see [manual](Manual) for an example)
+  * Replaced log4j with slf4j
+  * Various bugfixes (most importantly a `NullPointerException` when mailing using your own `Session` instance
 
 v2.1
 
