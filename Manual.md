@@ -82,7 +82,7 @@ There are some alternatives around, such as the [Spring mailing framework](http:
 
 # Roadmap #
 
-  * Support for proxy server
+  * Support for proxy server?
 
 # Developing Simple Java Mail #
 
@@ -93,10 +93,3 @@ Example:
 
 Also check out the developers version of the Javadoc:
   * [Javadoc for developers](http://simple-java-mail.googlecode.com/svn/trunk/javadoc/developers/index.html)
-
-### Some factoids ###
-
-Simple Java Mail's working title is Vesijama, which migrated from [vesijama.googlecode.com](http://code.google.com/p/vesijama/). Vesijama Stands for Very Simple Java Mail.
-
-&lt;wiki:gadget url="http://www.ohloh.net/p/328803/widgets/project\_factoids.xml" border="0" width="400"/&gt;
-&lt;wiki:gadget url="http://www.ohloh.net/p/328803/widgets/project\_languages.xml" border="0" width="400" height="200"/&gt;
