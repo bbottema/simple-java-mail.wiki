@@ -4,7 +4,7 @@ Simple Java Mail aims to be the simplest to use lightweight mailing framework fo
 
 The Simple Java Mail framework essentially is a wrapper around the JavaMail smtp mailing API that allows users to define emails on a high abstraction level without having to deal with mumbo jumbo such a 'multipart' and 'mimemessage'.
 
-### [Simple Java Mail one-page manual](Manual.md) ###
+### [Simple Java Mail one-page manual](Manual) ###
 
 
 ---
