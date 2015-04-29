@@ -51,7 +51,23 @@ You can also pass in your own preconfigured mail _Session_ instance, so this fra
 new Mailer(yourSession).sendMail(email);
 ```
 
+Another way to creat an email is by using the fluent builder interface:
+
+```
+Email email = new Email.Builder()
+	.from("lollypop", "lolly.pop@somemail.com")
+	.to("C. Cane", "candycane@candyshop.org")
+	.to("C. Bo", "chocobo@candyshop.org")
+	.subject("hey")
+	.text("We should meet up! ;)")
+	.build();
+```
+
+---
+
 [Concerning the log4j warning](Log4jAppendersWarning.md)
+
+---
 
 ### Using SSL / TLS ###
 
