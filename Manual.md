@@ -4,7 +4,7 @@ Simple Java Mail is a lightweight wrapper framework for [Sun's JavaMail](http://
 
 This library has been specifically designed to be RFC compliant and produce e-mails of any complexity that are correctly interpreted by e-mail clients.
 
-[Why Simple Java Mail being RFC compliant is important](RFC_Compliant.md)
+[Why Simple Java Mail being RFC compliant is important](RFC_Compliant)
 
 **When using this library, you may refer to the [Javadoc for users](http://simple-java-mail.googlecode.com/svn/trunk/javadoc/users/index.html)** (But really, the example below should probably be enough).
 
