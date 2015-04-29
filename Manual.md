@@ -10,7 +10,7 @@ This library has been specifically designed to be RFC compliant and produce e-ma
 
 # Required libraries #
 
-Also see: [NOTICE.txt](http://code.google.com/p/simple-java-mail/source/browse/trunk/NOTICE.txt)
+Also see: [NOTICE.txt](https://github.com/bbottema/simple-java-mail/blob/master/NOTICE.txt)
 
 Because Simple Java Mail builds on the native JavaMail library, it has the same dependencies and adds log4j to it (although the sourcecode could be modified to use Java's built in logging framework).
 
