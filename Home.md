@@ -10,9 +10,7 @@ The Simple Java Mail framework essentially is a wrapper around the JavaMail smtp
 ---
 
 
-### Latest Progress ###
-
-Simple Java Mail is now available in Maven Central!
+Simple Java Mail is now available in Maven Central:
 
 ```
 <dependency>
@@ -21,6 +19,10 @@ Simple Java Mail is now available in Maven Central!
     <version>2.1</version>
 </dependency>
 ```
+
+### Latest Progress ###
+
+v2.2 (unreleased): [fluent interface](http://en.wikipedia.org/wiki/Builder_pattern) for building emails (see [manual](https://github.com/bbottema/simple-java-mail/wiki/Manual) for example), bugfixes
 
 v2.1
 
