@@ -22,7 +22,7 @@ Simple Java Mail is now available in Maven Central:
 
 ### Latest Progress ###
 
-v2.2 (unreleased): [fluent interface](http://en.wikipedia.org/wiki/Builder_pattern) for building emails (see [manual](https://github.com/bbottema/simple-java-mail/wiki/Manual) for example), bugfixes
+v2.2 (unreleased): [fluent interface](http://en.wikipedia.org/wiki/Builder_pattern) for building emails (see [manual](Manual) for an example), bugfixes
 
 v2.1
 
