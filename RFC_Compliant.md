@@ -1,4 +1,4 @@
-## Why Simple Java Mail being RFC compliant is important ##
+### Why Simple Java Mail being RFC compliant is important ###
 
 One thing that plagues other smaller libraries is the lack of true RFC compliance. Though fine for simple mails, this becomes a testing nightmare if for example you need to send an HTML mail (with text fall-back?) using both attachment and embedded images.
 
