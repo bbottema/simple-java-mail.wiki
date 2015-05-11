@@ -12,11 +12,10 @@ This library has been specifically designed to be RFC compliant and produce e-ma
 
 Also see: [NOTICE.txt](https://github.com/bbottema/simple-java-mail/blob/master/NOTICE.txt)
 
-Because Simple Java Mail builds on the native JavaMail library, it has the same dependencies and adds log4j to it (although the sourcecode could be modified to use Java's built in logging framework).
+Because Simple Java Mail builds on the native JavaMail library, it has the same dependencies and adds SLF4J to it.
 
-Simple Java Mail uses a couple of jars that are all opensource. These are the Apache log4j library and Sun JavaMail API library (only the smtp sublibraries, version 1.3.2 and up including 1.4.4). It uses the javax.activation package as well, which is shipped with JavaEE or is available as seperate package.
+Simple Java Mail uses a couple of jars that are all opensource. These are the SLF4J library and Sun JavaMail API library (only the smtp sublibraries, version 1.3.2 and up including 1.4.4). It uses the javax.activation package as well, which is shipped with JavaEE or is available as separate package.
 
-  * [Log4j](http://logging.apache.org/log4j/1.2/index.html) (download [log4j.jar](http://simple-java-mail.googlecode.com/files/log4j-1.2.15.jar))
   * [JavaMail framework](http://www.oracle.com/technetwork/java/javamail/index.html) (download 1.4.4: [smtp.jar](http://simple-java-mail.googlecode.com/files/smtp-1.4.4.jar), [mailapi.jar](http://simple-java-mail.googlecode.com/files/mailapi-1.4.4.jar))
   * [Activation framework](http://java.sun.com/javase/technologies/desktop/javabeans/jaf/index.jsp) (included in jre1.6, or download [activation.jar](http://simple-java-mail.googlecode.com/files/activation.jar))
 
@@ -51,7 +50,7 @@ You can also pass in your own preconfigured mail _Session_ instance, so this fra
 new Mailer(yourSession).sendMail(email);
 ```
 
-Another way to creat an email is by using the fluent builder interface:
+Another way to create an email is by using the fluent builder interface:
 
 ```
 Email email = new Email.Builder()
