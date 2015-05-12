@@ -12,6 +12,6 @@ The problem becomes evident when testing the mail in various e-mail clients (bot
   * header information is missing or incorrect so you can't see how long a download will take,
   * from/to addresses being malformed (like missing the `<name>` part in '`<name> adres@domain.com`')
 
-The research has been done and Simple Java Mail is RFC compliant for simple to complex mails. Furthermore, it has been confirmed by a professional test team that mails sent using Simple Java Mail are displayed consistent and correctly in a range of known clients such as Outlook, Thunderbird, Gmail, Hotmail etc.
+The research has been done and Simple Java Mail is RFC compliant for simple to complex mails. Furthermore, it has been confirmed by a professional test team that mails sent using Simple Java Mail are displayed consistently and correctly in a range of known clients such as Outlook, Thunderbird, Gmail, Hotmail etc.
 
 [back to the Manual](Manual)
