@@ -87,8 +87,8 @@ You can add extra properties to the internally created Session instance, if you 
 
 ```java
 Properties props = new Properties();
-props.setProperty("mail.smtp.timeout", "localhost");
-props.setProperty("mail.smtp.connectiontimeout", "localhost");
+props.setProperty("mail.smtp.timeout", 30000);
+props.setProperty("mail.smtp.connectiontimeout", 10000);
 
 Mailer mailer = new Mailer("smtp.host.com", 25, "username", "password");
 mailer.applyProperties(props);
