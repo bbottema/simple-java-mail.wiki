@@ -25,7 +25,7 @@ For most use cases there are only three classes exposed to the public. These are
 
 Here's an example:
 
-```
+```java
 final Email email = new Email();
 
 email.setFromAddress("lollypop", "lolly.pop@somemail.com");
@@ -46,13 +46,13 @@ new Mailer("smtp.host.com", 25, "username", "password").sendMail(email);
 
 You can also pass in your own preconfigured mail _Session_ instance, so this framework is backwards compatible with whatever you use now.
 
-```
+```java
 new Mailer(yourSession).sendMail(email);
 ```
 
 Another way to create an email is by using the fluent builder interface:
 
-```
+```java
 Email email = new Email.Builder()
 	.from("lollypop", "lolly.pop@somemail.com")
 	.to("C. Cane", "candycane@candyshop.org")
@@ -66,7 +66,7 @@ Email email = new Email.Builder()
 
 Using SSL (and TLS) is easy!
 
-```
+```java
 new Mailer("smtp.host.com", 25, "username", "password", TransportStrategy.SMTP_SSL).sendMail(email);
 new Mailer("smtp.host.com", 25, "username", "password", TransportStrategy.SMTP_TLS).sendMail(email);
 ```
@@ -76,7 +76,7 @@ Although I've successfully used SMTP\_SLL with gmail's smtp server, I'm not conv
 
 ### Adding headers ###
 
-```
+```java
 Email email = new Email();
 email.addHeader("X-Priority", 2);
 ```
@@ -85,7 +85,7 @@ email.addHeader("X-Priority", 2);
 
 You can add extra properties to the internally created Session instance, if you want to do some custom tailoring:
 
-```
+```java
 Properties props = new Properties();
 props.setProperty("mail.smtp.timeout", "localhost");
 props.setProperty("mail.smtp.connectiontimeout", "localhost");
@@ -98,7 +98,7 @@ mailer.applyProperties(props);
 
 For emergencies, you can also get a hold of the internal Session instance itself. You should never need this however and if you do it means Simple Java Mail failed to simplify the configuration process for you. Please let us know how we can help alleviate this need.
 
-```
+```java
 Mailer mailer = new Mailer("smtp.host.com", 25, "username", "password");
 Session session = mailer.getSession();
 // do your thing with session
