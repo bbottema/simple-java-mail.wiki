@@ -81,6 +81,29 @@ Email email = new Email();
 email.addHeader("X-Priority", 2);
 ```
 
+### Modifying the internal Session instance with Properties ###
+
+You can add extra properties to the internally created Session instance, if you want to do some custom tailoring:
+
+```
+Properties props = new Properties();
+props.setProperty("mail.smtp.timeout", "localhost");
+props.setProperty("mail.smtp.connectiontimeout", "localhost");
+
+Mailer mailer = new Mailer("smtp.host.com", 25, "username", "password");
+mailer.applyProperties(props);
+```
+
+### Modifying the internal Session instance directly ###
+
+For emergencies, you can also get a hold of the internal Session instance itself. You should never need this however and if you do it means Simple Java Mail failed to simplify the configuration process for you. Please let us know how we can help alleviate this need.
+
+```
+Mailer mailer = new Mailer("smtp.host.com", 25, "username", "password");
+Session session = mailer.getSession();
+// do your thing with session
+```
+
 ### Additional validation Utilities ###
 
 There are two more classes exposed for public use, concerning e-mail validation. [EmailValidationUtil](http://simple-java-mail.googlecode.com/svn/trunk/javadoc/users/org/codemonkey/simplejavamail/EmailValidationUtil.html) can be used to validate any e-mail aside from sending them. It is used internally, but if you want you can use this tool yourself as well. The validation methods optionally accept an instance of the second available class, [EmailAddressValidationCriteria](http://simple-java-mail.googlecode.com/svn/trunk/javadoc/users/org/codemonkey/simplejavamail/EmailAddressValidationCriteria.html), which influences how strict validation works.
