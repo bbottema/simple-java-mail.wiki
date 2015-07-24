@@ -16,17 +16,25 @@ Simple Java Mail is available in Maven Central:
 <dependency>
     <groupId>org.codemonkey.simplejavamail</groupId>
     <artifactId>simple-java-mail</artifactId>
-    <version>2.1</version>
+    <version>2.3</version>
 </dependency>
 ```
 
 ### Latest Progress ###
 
-v2.2 (unreleased): 
+v2.3
 
-  * [Fluent interface](http://en.wikipedia.org/wiki/Builder_pattern) for building emails (see [manual](Manual) for an example)
-  * Replaced log4j with slf4j
-  * Various bugfixes (most importantly a `NullPointerException` when mailing using your own `Session` instance
+  * [#19](https://github.com/bbottema/simple-java-mail/issues/19): supporting custom Session Properties now and emergency access to internal Session object.
+
+
+v2.2
+
+  * [#3](https://github.com/bbottema/simple-java-mail/issues/3): turned off email regex validation by default, with the option to turn it back on
+  * [#7](https://github.com/bbottema/simple-java-mail/issues/7): fixed NullPointerException when using your own Session instance
+  * [#10](https://github.com/bbottema/simple-java-mail/issues/10): properly UTF-8 encode recipient addresses
+  * [#14](https://github.com/bbottema/simple-java-mail/issues/14): switched to SLF4J, so you can easily use your own selected logging framework
+  * [#17](https://github.com/bbottema/simple-java-mail/issues/17): Added [fluent interface](http://en.wikipedia.org/wiki/Builder_pattern) for building emails (see [manual](https://github.com/bbottema/simple-java-mail/wiki/Manual) for an example)
+
 
 v2.1
 
