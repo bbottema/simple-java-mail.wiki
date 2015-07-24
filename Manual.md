@@ -62,12 +62,6 @@ Email email = new Email.Builder()
 	.build();
 ```
 
----
-
-[Concerning the log4j warning](Log4jAppendersWarning.md)
-
----
-
 ### Using SSL / TLS ###
 
 Using SSL (and TLS) is easy!
