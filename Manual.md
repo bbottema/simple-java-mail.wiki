@@ -124,4 +124,4 @@ Example:
 `ant -Dhost=smtp.someserver.com -Dport=25 -Dusername=joe -Dpassword=sixpack`
 
 Also check out the developers version of the Javadoc:
-  * [Javadoc for developers](http://simple-java-mail.googlecode.com/svn/trunk/javadoc/developers/index.html)
+  * [Javadoc for developers](https://github.com/bbottema/simple-java-mail/blob/master/javadoc/developers/index.html)
