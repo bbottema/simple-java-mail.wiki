@@ -6,7 +6,7 @@ This library has been specifically designed to be RFC compliant and produce e-ma
 
 [Why Simple Java Mail being RFC compliant is important](RFC_Compliant)
 
-**When using this library, you may refer to the [Javadoc for users](http://simple-java-mail.googlecode.com/svn/trunk/javadoc/users/index.html)** (But really, the example below should probably be enough).
+**When using this library, you may refer to the [Javadoc for users](https://github.com/bbottema/simple-java-mail/blob/master/javadoc/users/index.html)** (But really, the example below should probably be enough).
 
 # Required libraries #
 
