@@ -118,10 +118,10 @@ There are some alternatives around, such as the [Spring mailing framework](http:
 
 # Developing Simple Java Mail #
 
-The sourcecode is relatively easy to understand and well commented. When you've checked out the code from the Subversion repository, you can run a build using `ant compile`, or `ant jar` if you like to create a jar while you're at it. To run the included test class use `ant` or `ant run`, which does the same. Make sure you provide some jvm arguments to indicate which smtp server to use for sending emails.
+The sourcecode is relatively easy to understand and well commented. When you've checked out the code from the repository, you can run a build using maven. To run the included test class use mvn -add instruction here...-. Make sure you provide some jvm arguments to indicate which smtp server to use for sending emails.
 
 Example:
-`ant -Dhost=smtp.someserver.com -Dport=25 -Dusername=joe -Dpassword=sixpack`
+`java -add instruction here...- -Dhost=smtp.someserver.com -Dport=25 -Dusername=joe -Dpassword=sixpack`
 
 Also check out the developers version of the Javadoc:
   * [Javadoc](http://www.javadoc.io/doc/org.codemonkey.simplejavamail/simple-java-mail/2.5.1)
