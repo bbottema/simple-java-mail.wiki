@@ -123,5 +123,5 @@ The sourcecode is relatively easy to understand and well commented. When you've 
 Example:
 `java -add instruction here...- -Dhost=smtp.someserver.com -Dport=25 -Dusername=joe -Dpassword=sixpack`
 
-Also check out the developers version of the Javadoc:
+Javadoc:
   * [Javadoc](http://www.javadoc.io/doc/org.codemonkey.simplejavamail/simple-java-mail/2.5.1)
