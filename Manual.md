@@ -106,7 +106,9 @@ Session session = mailer.getSession();
 
 ### Additional validation Utilities ###
 
-There are two more classes exposed for public use, concerning e-mail validation. [EmailValidationUtil](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/3.0.2/org/codemonkey/simplejavamail/EmailValidationUtil.html) can be used to validate any e-mail aside from sending them. It is used internally, but if you want you can use this tool yourself as well. The validation methods optionally accept an instance of the second available class, [EmailAddressValidationCriteria](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/3.0.2/org/codemonkey/simplejavamail/EmailAddressValidationCriteria.html), which influences how strict validation works.
+There are some more classes exposed regarding e-mail validation. These classes come from an external small library that is packaged along with Simple Java Mail.
+
+Lookup [email-rfc2822-validator](https://github.com/bbottema/email-rfc2822-validator) (GitHub) for details.
 
 # Alternatives #
 
@@ -114,7 +116,7 @@ There are some alternatives around, such as the [Spring mailing framework](http:
 
 # Roadmap #
 
-  * Support for proxy server?
+  * Nothing! Please provide feature requests
 
 # Developing Simple Java Mail #
 
