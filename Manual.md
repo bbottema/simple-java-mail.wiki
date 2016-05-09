@@ -6,7 +6,7 @@ This library has been specifically designed to be RFC compliant and produce e-ma
 
 [Why Simple Java Mail being RFC compliant is important](RFC_Compliant)
 
-**When using this library, you may refer to the [Javadoc](http://www.javadoc.io/doc/org.codemonkey.simplejavamail/simple-java-mail/2.5.1)** (But really, the example below should probably be enough).
+**When using this library, you may refer to the [Javadoc](http://www.javadoc.io/doc/org.codemonkey.simplejavamail/simple-java-mail/3.0.2)** (But really, the example below should probably be enough).
 
 # Required libraries #
 
@@ -21,7 +21,7 @@ Simple Java Mail uses a couple of jars that are all opensource. These are the SL
 
 # Example usage #
 
-For most use cases there are only three classes exposed to the public. These are [Email](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/2.5.1/org/codemonkey/simplejavamail/Email.html), [Mailer](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/2.5.1/org/codemonkey/simplejavamail/Mailer.html) and [MailException](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/2.5.1/org/codemonkey/simplejavamail/MailException.html). Simply create and fill an email and then call `mailer.send(yourEmail)` and that's it. Optionally catch runtime MailExceptions.
+For most use cases there are only three classes exposed to the public. These are [Email](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/3.0.2/org/codemonkey/simplejavamail/Email.html), [Mailer](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/3.0.2/org/codemonkey/simplejavamail/Mailer.html) and [MailException](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/3.0.2/org/codemonkey/simplejavamail/MailException.html). Simply create and fill an email and then call `mailer.send(yourEmail)` and that's it. Optionally catch runtime MailExceptions.
 
 Here's an example:
 
@@ -106,7 +106,7 @@ Session session = mailer.getSession();
 
 ### Additional validation Utilities ###
 
-There are two more classes exposed for public use, concerning e-mail validation. [EmailValidationUtil](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/2.5.1/org/codemonkey/simplejavamail/EmailValidationUtil.html) can be used to validate any e-mail aside from sending them. It is used internally, but if you want you can use this tool yourself as well. The validation methods optionally accept an instance of the second available class, [EmailAddressValidationCriteria](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/2.5.1/org/codemonkey/simplejavamail/EmailAddressValidationCriteria.html), which influences how strict validation works.
+There are two more classes exposed for public use, concerning e-mail validation. [EmailValidationUtil](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/3.0.2/org/codemonkey/simplejavamail/EmailValidationUtil.html) can be used to validate any e-mail aside from sending them. It is used internally, but if you want you can use this tool yourself as well. The validation methods optionally accept an instance of the second available class, [EmailAddressValidationCriteria](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/3.0.2/org/codemonkey/simplejavamail/EmailAddressValidationCriteria.html), which influences how strict validation works.
 
 # Alternatives #
 
@@ -123,4 +123,4 @@ The sourcecode is relatively easy to understand and well commented. When you've 
 Example:
 `java -add instruction here...- -Dhost=smtp.someserver.com -Dport=25 -Dusername=joe -Dpassword=sixpack`
 
-  * [Javadoc](http://www.javadoc.io/doc/org.codemonkey.simplejavamail/simple-java-mail/2.5.1)
+  * [Javadoc](http://www.javadoc.io/doc/org.codemonkey.simplejavamail/simple-java-mail/3.0.2)
