@@ -116,7 +116,7 @@ There are some alternatives around, such as the [Spring mailing framework](http:
 
 # Roadmap #
 
-  * Support for DKIM (http://blog.endpoint.com/2014/04/spf-dkim-and-dmarc-brief-explanation.html)
+  * Nothing! Please provide featyre requests.
 
 # Developing Simple Java Mail #
 
