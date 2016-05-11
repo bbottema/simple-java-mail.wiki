@@ -128,7 +128,7 @@ There are some alternatives around, such as the [Spring mailing framework](http:
 
 # Roadmap #
 
-  * Nothing! Please provide featyre requests.
+  * Nothing! Please provide feature requests.
 
 # Developing Simple Java Mail #
 
