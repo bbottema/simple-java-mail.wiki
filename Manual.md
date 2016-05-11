@@ -8,17 +8,6 @@ This library has been specifically designed to be RFC compliant and produce e-ma
 
 **When using this library, you may refer to the [Javadoc](http://www.javadoc.io/doc/org.codemonkey.simplejavamail/simple-java-mail/3.0.2)** (But really, the example below should probably be enough).
 
-# Required libraries #
-
-Also see: [NOTICE.txt](https://github.com/bbottema/simple-java-mail/blob/master/NOTICE.txt)
-
-Because Simple Java Mail builds on the native JavaMail library, it has the same dependencies and adds SLF4J to it.
-
-Simple Java Mail uses a couple of jars that are all opensource. These are the SLF4J library and Sun JavaMail API library (only the smtp sublibraries, version 1.3.2 and up including 1.4.4). It uses the javax.activation package as well, which is shipped with JavaEE or is available as separate package.
-
-  * [JavaMail framework](http://www.oracle.com/technetwork/java/javamail/index.html) (download 1.4.4: [smtp.jar](http://simple-java-mail.googlecode.com/files/smtp-1.4.4.jar), [mailapi.jar](http://simple-java-mail.googlecode.com/files/mailapi-1.4.4.jar))
-  * [Activation framework](http://java.sun.com/javase/technologies/desktop/javabeans/jaf/index.jsp) (included in jre1.6, or download [activation.jar](http://simple-java-mail.googlecode.com/files/activation.jar))
-
 # Example usage #
 
 For most use cases there are only three classes exposed to the public. These are [Email](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/3.0.2/org/codemonkey/simplejavamail/Email.html), [Mailer](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/3.0.2/org/codemonkey/simplejavamail/Mailer.html) and [MailException](http://static.javadoc.io/org.codemonkey.simplejavamail/simple-java-mail/3.0.2/org/codemonkey/simplejavamail/MailException.html). Simply create and fill an email and then call `mailer.send(yourEmail)` and that's it. Optionally catch runtime MailExceptions.
@@ -121,6 +110,17 @@ new Mailer(...).sendMail(signedEmail);
 ```
 
 Simple Java Mail uses [java-utils-mail-dkim](https://github.com/markenwerk/java-utils-mail-dkim) (dependency packaged along) to perform the DNS DKIM record check on the given domain.
+
+# Required libraries #
+
+Also see: [NOTICE.txt](https://github.com/bbottema/simple-java-mail/blob/master/NOTICE.txt)
+
+Because Simple Java Mail builds on the native JavaMail library, it has the same dependencies and adds SLF4J to it.
+
+Simple Java Mail uses a couple of jars that are all opensource. These are the SLF4J library and Sun JavaMail API library (only the smtp sublibraries, version 1.3.2 and up including 1.4.4). It uses the javax.activation package as well, which is shipped with JavaEE or is available as separate package.
+
+  * [JavaMail framework](http://www.oracle.com/technetwork/java/javamail/index.html) (download 1.4.4: [smtp.jar](http://simple-java-mail.googlecode.com/files/smtp-1.4.4.jar), [mailapi.jar](http://simple-java-mail.googlecode.com/files/mailapi-1.4.4.jar))
+  * [Activation framework](http://java.sun.com/javase/technologies/desktop/javabeans/jaf/index.jsp) (included in jre1.6, or download [activation.jar](http://simple-java-mail.googlecode.com/files/activation.jar))
 
 # Alternatives #
 
