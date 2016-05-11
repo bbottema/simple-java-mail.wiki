@@ -112,7 +112,7 @@ Lookup [email-rfc2822-validator](https://github.com/bbottema/email-rfc2822-valid
 
 ### Signing with DKIM ###
 
-Simple Java Mail also supports signing with DKIM domain keys:
+Simple Java Mail also supports signing with [DKIM](http://blog.endpoint.com/2014/04/spf-dkim-and-dmarc-brief-explanation.html) domain keys:
 
 ```java
 final Email signedEmail = new Email();
