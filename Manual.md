@@ -110,6 +110,18 @@ There are some more classes exposed regarding e-mail validation. These classes c
 
 Lookup [email-rfc2822-validator](https://github.com/bbottema/email-rfc2822-validator) (GitHub) for details.
 
+### Signing with DKIM ###
+
+Simple Java Mail also supports signing with DKIM domain keys:
+
+```java
+final Email signedEmail = new Email();
+signedEmail.signWithDomainKey(privateKey byte[] / File / InputStream, "your_domain.org", "your_selector");
+new Mailer(...).sendMail(signedEmail);
+```
+
+Simple Java Mail uses [java-utils-mail-dkim](https://github.com/markenwerk/java-utils-mail-dkim) (dependency packaged along) to perform the DNS DKIM record check on the given domain.
+
 # Alternatives #
 
 There are some alternatives around, such as the [Spring mailing framework](http://static.springframework.org/spring/docs/2.0.x/reference/mail.html) or the [Apache Commons Mail](http://commons.apache.org/email/userguide.html). However, Spring works a bit awkward with anonymous subclasses and stuff (and you need Spring in your dependencies), while Apache Commons Mail isn't as simple and straightforward as it could be.
